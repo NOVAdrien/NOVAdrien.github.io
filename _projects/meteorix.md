@@ -12,10 +12,10 @@ _Polytech Sorbonne / LIP6, October 2025 to present_
 
 **What I did**
 
-- Built benchmarking pipelines that measure latency, throughput and accuracy of real-time detectors on edge hardware.
+- Built benchmarking pipelines that measure latency, throughput and accuracy of real-time detectors.
 - Compared YOLO26n, DETR-ResNet-50 and RF-DETR Small.
 - Automated the evaluation on 1,382 validation images, with confidence and IoU threshold sweeps and an analysis of errors on out-of-distribution images.
 
-**Result.** YOLO26n reached **181.8 FPS, or 5.5 ms per image**.
+**Status.** In progress. Running on an embedded device is a mid- to long-term goal.
 
 **Paper in preparation (co-author).** _Onboard Meteor Detection Using Embedded Vision and Deep Learning: A Comparative Study of YOLO26, DETR-ResNet-50, and RF-DETR._

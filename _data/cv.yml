@@ -37,8 +37,8 @@ cv:
         start_date: 2025-10
         summary: Research project for nanosatellite onboard processing, Oct. 2025 – Present
         highlights:
-          - Designed and executed performance benchmarking pipelines for real-time object detection models on edge hardware under strict bandwidth and compute constraints.
-          - Evaluated latency, throughput, and accuracy trade-offs across YOLO26n, DETR-ResNet-50, and RF-DETR Small; achieved 181.8 FPS (5.5 ms latency) on YOLO26n.
+          - Designed and executed performance benchmarking pipelines for real-time object detection models for onboard use under strict bandwidth and compute constraints.
+          - Evaluated latency, throughput, and accuracy trade-offs across YOLO26n, DETR-ResNet-50, and RF-DETR Small.
           - Built automated evaluation tooling, confidence/IoU threshold sensitivity sweeps, and out-of-distribution error analysis on 1,382 validation images.
           - Co-authoring a paper on lightweight embedded vision for autonomous satellite triage.
       - company: BPCE Infogérance & Technologies
