@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Research, course and team projects in machine learning, embedded AI and high-performance computing.
 nav: true
-nav_order: 3
-display_categories: [work, fun]
+nav_order: 1
+display_categories: [research, engineering]
 horizontal: false
 ---
 
@@ -63,3 +63,11 @@ horizontal: false
   {% endif %}
 {% endif %}
 </div>
+
+## More code
+
+- [Ames Housing analysis](https://github.com/NOVAdrien/Projet-Analyse-de-donnees-AmesHousing): PCA, clustering and price models on 2,930 home sales, in R. An AdaBoost classifier separated above-median from below-median prices with 93.0% test accuracy.
+- [Lake remediation with a bioreactor](https://github.com/NOVAdrien/Modelisation-de-depollution-d-un-lac-avec-un-bioreacteur): nonlinear ODE model, stability analysis and pumping-rate optimisation with SciPy.
+- [Image transformations in RISC-V assembly](https://github.com/NOVAdrien/Transformations-d-images-en-assembleur): rotation, translation and scaling of XPM images in C and assembly.
+- [Networked two-player chess](https://github.com/NOVAdrien/ChessGame): client-server game in C over TCP and UDP, with an SDL2 interface.
+- [Handcrafted ML playground](https://github.com/NOVAdrien/handcrafted-ml-playground): machine learning models built by hand to understand how they work.
