@@ -1,0 +1,76 @@
+---
+layout: default
+---
+{% comment %} Page of one project or one experience. {% endcomment %}
+{% if page.collection == 'projects' %}
+  {% assign back = '/#projects' %}
+  {% assign back_name = 'Projects' %}
+{% else %}
+  {% assign back = '/#experience' %}
+  {% assign back_name = 'Experience' %}
+{% endif %}
+<div class="post nw-entry">
+  <header class="post-header">
+    <p class="nw-back">
+      <a href="{{ back | relative_url }}"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>{{ back_name }}</a>
+    </p>
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-description">{{ page.description }}</p>
+  </header>
+
+  <div class="nw-columns">
+    <article>
+      {% if page.img %}
+        <figure class="nw-figure">
+          <img
+            {% if page.img_fit == 'contain' %}
+              class="nw-contain"
+            {% endif %}
+            src="{{ page.img | relative_url }}"
+            alt="{{ page.caption | escape }}"
+          >
+          <figcaption>{{ page.caption }}</figcaption>
+        </figure>
+      {% endif %}
+      {{ content }}
+    </article>
+
+    <aside class="nw-card nw-facts" aria-label="At a glance">
+      <dl>
+        {% for fact in page.facts %}
+          <dt>{{ fact[0] }}</dt>
+          <dd>{{ fact[1] }}</dd>
+        {% endfor %}
+        {% if page.stack %}
+          <dt>Tools and methods</dt>
+          <dd>
+            <ul class="nw-tags">
+              {% for item in page.stack %}
+                <li>{{ item }}</li>
+              {% endfor %}
+            </ul>
+          </dd>
+        {% endif %}
+      </dl>
+      {% for link in page.links %}
+        <a class="nw-btn" href="{{ link[1] }}">{{ link[0] }}</a>
+      {% endfor %}
+    </aside>
+  </div>
+
+  {% if page.collection == 'projects' %}
+    {% assign sorted_projects = site.projects | sort: 'importance' %}
+    {% assign next = sorted_projects | first %}
+    {% for project in sorted_projects %}
+      {% if project.importance > page.importance %}
+        {% assign next = project %}
+        {% break %}
+      {% endif %}
+    {% endfor %}
+    <a class="nw-card nw-next" href="{{ next.url | relative_url }}">
+      <span>Next project</span>
+      <strong>{{ next.title }}</strong>
+      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+    </a>
+  {% endif %}
+</div>

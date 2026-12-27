@@ -4,7 +4,7 @@ layout: default
 {% assign home = site.data.home %}
 {% assign socials = site.data.socials %}
 
-<section class="nw-hero" id="about">
+<section class="nw-hero">
   <svg class="nw-sky" viewBox="0 0 1280 640" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
     <g>
       {% assign stars = '60 90,210 40,420 70,610 30,690 190,730 420,905 60,1080 30,1230 120,1250 330,1190 520,650 560,30 420,340 600,20 240' | split: ',' %}
@@ -20,12 +20,15 @@ layout: default
       {{ site.first_name }}
       {{ site.last_name }}
     </h1>
+    {% if home.subtitle %}
+      <p class="nw-subtitle">{{ home.subtitle }}</p>
+    {% endif %}
     <div class="nw-lead">{{ content }}</div>
     {% if home.availability %}
       <div class="nw-status"><span class="nw-dot"></span>{{ home.availability | markdownify }}</div>
     {% endif %}
     <div class="nw-actions">
-      <a class="nw-btn nw-primary" href="{{ socials.cv_pdf | relative_url }}"
+      <a class="nw-btn nw-primary" href="{{ socials.cv_pdf | relative_url }}" target="_blank" rel="noopener"
         ><i class="fa-solid fa-download" aria-hidden="true"></i>Download my CV</a
       >
       <a class="nw-btn" href="mailto:{{ socials.email }}">Get in touch</a>
@@ -40,7 +43,7 @@ layout: default
       <p class="nw-place"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{{ home.location }}</p>
     {% endif %}
   </div>
-  <div class="nw-photo">
+  <div class="nw-photo{% if page.image_shape == 'circle' %} nw-circle{% endif %}">
     <img
       src="{{ page.image | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
       alt="{{ site.first_name }} {{ site.last_name }}"
@@ -53,38 +56,61 @@ layout: default
   </div>
 </section>
 
+<section class="nw-section" id="about">
+  <h2>About</h2>
+  <div class="nw-grid nw-two nw-about">
+    {% for item in home.about %}
+      <div>
+        <h3>{{ item.title }}</h3>
+        {{ item.text | markdownify }}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
 <section class="nw-section" id="experience">
   <h2>Experience</h2>
-  <ol class="nw-timeline">
-    {% for job in home.experience %}
-      <li
-        {% if job.current %}
-          class="current"
-        {% endif %}
-      >
-        <div class="nw-row">
-          <h3>{{ job.role }}</h3>
-          <span class="nw-dates">{{ job.dates }}</span>
-        </div>
-        <p class="nw-where">{{ job.place }}</p>
-        <p>{{ job.text }}</p>
-      </li>
-    {% endfor %}
-  </ol>
+  {% for group in home.experience %}
+    <h3 class="nw-group">{{ group.name }}</h3>
+    <ol class="nw-timeline">
+      {% for job in group.jobs %}
+        <li
+          {% if job.current %}
+            class="current"
+          {% endif %}
+        >
+          <div class="nw-row">
+            <h4>
+              {% if job.page %}
+                <a href="{{ job.page | relative_url }}">
+                  {{- job.role -}}
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                ></a>
+              {% else %}
+                {{ job.role }}
+              {% endif %}
+            </h4>
+            <span class="nw-dates">{{ job.dates }}</span>
+          </div>
+          <p class="nw-where">{{ job.place }}</p>
+          <p>{{ job.text }}</p>
+        </li>
+      {% endfor %}
+    </ol>
+  {% endfor %}
 </section>
 
 <section class="nw-section" id="projects">
   <h2>Projects</h2>
   <div class="nw-grid">
-    {% assign categories = 'research,engineering' | split: ',' %}
-    {% for category in categories %}
-      {% assign sorted_projects = site.projects | where: 'category', category | sort: 'importance' %}
-      {% for project in sorted_projects %}
+    {% assign sorted_projects = site.projects | sort: 'importance' %}
+    {% for project in sorted_projects %}
+      {% unless project.category == 'other' %}
         {% include projects.liquid %}
-      {% endfor %}
+      {% endunless %}
     {% endfor %}
   </div>
-  <p class="nw-more"><a href="{{ '/projects/' | relative_url }}">All projects and more code</a></p>
+  <p class="nw-more"><a href="{{ '/projects/' | relative_url }}">See all projects</a></p>
 </section>
 
 <section class="nw-section" id="education">
@@ -94,8 +120,18 @@ layout: default
       <div class="nw-card">
         <h3>{{ item.school }}</h3>
         <p class="nw-strong">{{ item.degree }}</p>
+        {% if item.note %}
+          <p class="nw-strong">{{ item.note }}</p>
+        {% endif %}
         <p class="nw-where">{{ item.dates }}</p>
-        <p>{{ item.text }}</p>
+        {% for group in item.courses %}
+          <h4>{{ group.name }}</h4>
+          <ul class="nw-tags">
+            {% for course in group.items %}
+              <li>{{ course }}</li>
+            {% endfor %}
+          </ul>
+        {% endfor %}
       </div>
     {% endfor %}
   </div>
@@ -114,6 +150,21 @@ layout: default
         </ul>
       </div>
     {% endfor %}
+  </div>
+</section>
+
+<section class="nw-section" id="publications">
+  <h2>Publications</h2>
+  {% include selected_papers.liquid %}
+  <p class="nw-more"><a href="{{ '/publications/' | relative_url }}">See the publications page</a></p>
+</section>
+
+<section class="nw-section" id="cv">
+  <h2>CV</h2>
+  <p class="nw-text">{{ home.cv.text }}</p>
+  <div class="nw-actions">
+    <a class="nw-btn" href="{{ '/cv/' | relative_url }}">Read my CV online</a>
+    <a class="nw-btn" href="{{ socials.cv_pdf | relative_url }}" target="_blank" rel="noopener">Open the PDF</a>
   </div>
 </section>
 

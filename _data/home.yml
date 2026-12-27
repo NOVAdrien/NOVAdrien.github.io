@@ -1,40 +1,98 @@
 # Short texts shown on the home page. The full CV is in cv.yml.
-location: Montréal, Québec
-availability: "Looking for a **6 to 8 month internship** from **May 2027**" # leave empty to hide the badge
+subtitle: Engineering student focused on machine learning, deep learning and computer vision
+location: Montréal, Québec · Paris, France
+availability: "Looking for a **6 to 8 month research project or internship** from **May 2027**" # leave empty to hide the badge
 hobbies: Away from the keyboard, I practise karate (3rd Dan) and Krav Maga, play jazz piano, and play chess.
 
+about:
+  - title: My profile
+    text: >-
+      I’m an engineering student in applied mathematics and computer science at **Polytech Sorbonne** in Paris.
+      Since September 2026 I’ve been in Montréal for a double degree with a master’s in information technology engineering at **ÉTS**.
+      Most of my projects are about deep learning under a real constraint: little compute, little labelled data, or a decision that someone has to understand.
+  - title: What I’ve done
+    text: >-
+      At **LIP6**, I studied how neural chess engines make their decisions, and published a report on HAL.
+      At **BPCE**, I built and deployed Python microservices.
+      Before that, two research internships at Sorbonne Université took me through numerical modelling and climate data.
+  - title: What I’m doing
+    text: >-
+      I’m benchmarking real-time object detectors for **METEORIX**, a nanosatellite project, and co-authoring a paper on it.
+      At ÉTS, I’m working on semi-supervised segmentation of cardiac MRI, and I lead data engineering for **OMER**, the human-powered submarine team.
+  - title: What I’m looking for
+    text: >-
+      To complete my double degree, I’m looking for a 6 to 8 month application project from **May 2027**.
+      It can be a **research project** in a laboratory or an **internship** in a company, in computer vision, machine learning engineering or embedded AI.
+
+# "page" is the page that opens when someone clicks on the title.
 experience:
-  - role: Embedded AI benchmarking
-    place: METEORIX, Polytech Sorbonne / LIP6
-    dates: Oct. 2025 to present
-    text: Benchmarking pipelines for real-time object detectors that must run on board a nanosatellite. Co-authoring a paper on the work.
-    current: true
-  - role: Full stack engineer intern
-    place: BPCE Infogérance & Technologies
-    dates: May to Aug. 2026
-    text: Python microservices with FastAPI, deployed with Docker on OpenShift, and Jenkins CI/CD pipelines.
-  - role: Research engineering intern
-    place: LIP6, Sorbonne Université
-    dates: Aug. 2025 to Mar. 2026
-    text: Explainability of neural chess engines (Lc0, Maia), an MCTS variant, and a report published on HAL.
-  - role: Research intern, numerical modelling
-    place: LJLL, Sorbonne Université
-    dates: May to June 2025
-    text: Multi-link Lagrangian mechanical models simulated in Python, with Fourier frequency sweeps.
-  - role: Research intern, data mining
-    place: METIS, Sorbonne Université
-    dates: May to Dec. 2023
-    text: Multi-city US climate datasets in R, with automated spatial visualisations.
+  - name: Research
+    jobs:
+      - role: Embedded AI benchmarking
+        place: METEORIX, Polytech Sorbonne / LIP6
+        dates: Oct. 2025 to present
+        text: Benchmarking pipelines for real-time object detectors that must run on board a nanosatellite. Co-authoring a paper on the work.
+        page: /projects/meteorix/
+        current: true
+      - role: Research engineering intern
+        place: LIP6, Sorbonne Université
+        dates: Aug. 2025 to Mar. 2026
+        text: Explainability of neural chess engines (Lc0, Maia), an MCTS variant, and a report published on HAL.
+        page: /projects/leela-chess-zero/
+      - role: Research intern, numerical modelling
+        place: LJLL, Sorbonne Université
+        dates: May to June 2025
+        text: Multi-link Lagrangian mechanical models simulated in Python, with Fourier frequency sweeps.
+        page: /experience/ljll/
+      - role: Research intern, data mining
+        place: METIS, Sorbonne Université
+        dates: May to Dec. 2023
+        text: Multi-city US climate datasets in R, with automated spatial visualisations.
+        page: /experience/metis/
+  - name: Industry
+    jobs:
+      - role: Full stack engineer intern
+        place: BPCE Infogérance & Technologies
+        dates: May to Aug. 2026
+        text: Python microservices with FastAPI, deployed with Docker on OpenShift, and Jenkins CI/CD pipelines.
+        page: /experience/bpce/
 
 education:
   - school: ÉTS Montréal
     degree: Master’s in Information Technology Engineering
+    note: Double degree with Polytech Sorbonne
     dates: 2026 to 2028
-    text: Deep learning for computer vision, big data analytics, software QA.
+    courses:
+      - name: Courses
+        items: [Deep learning for computer vision, Big data analytics, Software quality assurance, Project management]
   - school: Polytech Sorbonne
     degree: Engineering degree in Applied Mathematics and Computer Science
     dates: 2024 to 2028
-    text: High-performance computing, machine learning, operating systems and assembly.
+    courses:
+      - name: Data and statistics
+        items: [Data analysis, Inferential statistics, Probability, Stochastic processes]
+      - name: Applied mathematics
+        items:
+          [
+            Continuous optimisation,
+            Nonlinear systems and numerical optimisation,
+            Numerical linear algebra,
+            Numerical analysis of PDEs,
+            Fourier analysis and convolution,
+          ]
+      - name: Computer science
+        items:
+          [
+            High-performance computing,
+            Advanced and distributed algorithms,
+            Object-oriented C++ and UML,
+            Computer architecture,
+            Systems programming,
+            Databases,
+          ]
+
+cv:
+  text: My full CV has more detail on my internships, projects and courses. You can read it on this site or open the PDF.
 
 skills:
   - name: Languages

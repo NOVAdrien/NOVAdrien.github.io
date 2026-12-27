@@ -191,6 +191,8 @@ newsletter:
 collections:
   books:
     output: true
+  experience:
+    output: true
   news:
     defaults:
       layout: post

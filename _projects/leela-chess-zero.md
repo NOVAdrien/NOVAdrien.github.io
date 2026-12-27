@@ -1,14 +1,21 @@
 ---
-layout: page
+layout: entry
 title: "Explaining Leela Chess Zero"
 description: What neural chess engines look at, and where heatmaps fall short.
 importance: 2
 category: research
+img: assets/img/projects/lczerolens.jpg
+caption: "Logo of lczerolens, the open-source library I contributed to."
 stack: [PyTorch, MCTS, Explainable AI]
-github: https://github.com/NOVAdrien/lczerolens
+facts:
+  - [When, "August 2025 to March 2026"]
+  - [Where, "LIP6, Sorbonne Université, Paris"]
+  - [Role, "Research engineering intern"]
+  - [Output, "Report published on HAL"]
+links:
+  - ["Report on HAL", https://hal.science/hal-05321380]
+  - ["My lczerolens fork", https://github.com/NOVAdrien/lczerolens]
 ---
-
-_Research internship, LIP6, Sorbonne Université, August 2025 to March 2026_
 
 **Problem.** Neural chess engines play very well, but it is hard to tell why they choose a move.
 
@@ -20,5 +27,3 @@ _Research internship, LIP6, Sorbonne Université, August 2025 to March 2026_
 - Contributed to the open-source `lczerolens` library.
 
 **Result.** Spatial heatmaps have a structural limit: they don't capture the order of moves in a sequence. The work is published as a report on HAL.
-
-**Links:** [report on HAL](https://hal.science/hal-05321380) · [my lczerolens fork](https://github.com/NOVAdrien/lczerolens)
