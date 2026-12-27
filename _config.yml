@@ -301,6 +301,8 @@ defaults:
 
 sass:
   style: compressed
+  load_paths:
+    - assets/_sass # _night-watch.scss, the look of this site
 
 # -----------------------------------------------------------------------------
 # Jekyll Minifier
