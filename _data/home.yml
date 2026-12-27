@@ -1,0 +1,47 @@
+# Short texts shown on the home page. The full CV is in cv.yml.
+location: Montréal, Québec
+availability: "Looking for a **6 to 8 month internship** from **May 2027**" # leave empty to hide the badge
+hobbies: Away from the keyboard, I practise karate (3rd Dan) and Krav Maga, play jazz piano, and play chess.
+
+experience:
+  - role: Embedded AI benchmarking
+    place: METEORIX, Polytech Sorbonne / LIP6
+    dates: Oct. 2025 to present
+    text: Benchmarking pipelines for real-time object detectors that must run on board a nanosatellite. Co-authoring a paper on the work.
+    current: true
+  - role: Full stack engineer intern
+    place: BPCE Infogérance & Technologies
+    dates: May to Aug. 2026
+    text: Python microservices with FastAPI, deployed with Docker on OpenShift, and Jenkins CI/CD pipelines.
+  - role: Research engineering intern
+    place: LIP6, Sorbonne Université
+    dates: Aug. 2025 to Mar. 2026
+    text: Explainability of neural chess engines (Lc0, Maia), an MCTS variant, and a report published on HAL.
+  - role: Research intern, numerical modelling
+    place: LJLL, Sorbonne Université
+    dates: May to June 2025
+    text: Multi-link Lagrangian mechanical models simulated in Python, with Fourier frequency sweeps.
+  - role: Research intern, data mining
+    place: METIS, Sorbonne Université
+    dates: May to Dec. 2023
+    text: Multi-city US climate datasets in R, with automated spatial visualisations.
+
+education:
+  - school: ÉTS Montréal
+    degree: Master’s in Information Technology Engineering
+    dates: 2026 to 2028
+    text: Deep learning for computer vision, big data analytics, software QA.
+  - school: Polytech Sorbonne
+    degree: Engineering degree in Applied Mathematics and Computer Science
+    dates: 2024 to 2028
+    text: High-performance computing, machine learning, operating systems and assembly.
+
+skills:
+  - name: Languages
+    items: [Python, C, C++, R, SQL, RISC-V assembly]
+  - name: Deep learning and vision
+    items: [PyTorch, TensorFlow, YOLO, DETR, U-Net, Explainable AI]
+  - name: Data and scientific computing
+    items: [PySpark, Spark SQL, HDFS, Scikit-Learn, SciPy, Pandas]
+  - name: HPC and DevOps
+    items: [MPI, OpenMP, Linux, Docker, OpenShift, FastAPI, Jenkins]

@@ -4,6 +4,7 @@ title: "Flight delay prediction at scale"
 description: Leakage-aware Spark pipeline on US flight and weather data.
 importance: 2
 category: engineering
+stack: [PySpark, HDFS, MLlib]
 ---
 
 _Big Data Analytics, ÉTS Montréal, October 2026 to present_

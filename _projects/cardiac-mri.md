@@ -4,6 +4,7 @@ title: "Cardiac MRI segmentation"
 description: Semi-supervised U-Net for the ACDC dataset.
 importance: 3
 category: engineering
+stack: [PyTorch, U-Net]
 ---
 
 _Deep Learning for Computer Vision, ÉTS Montréal, October 2026 to present_

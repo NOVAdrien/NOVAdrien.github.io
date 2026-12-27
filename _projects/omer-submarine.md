@@ -5,6 +5,7 @@ description: Telemetry and data engineering for a competition submarine.
 img: assets/img/omer_logo.png
 importance: 4
 category: engineering
+stack: [Sensors, Data pipelines, ML]
 ---
 
 _Volunteer data engineer, OMER team, ÉTS Montréal, September 2026 to present_

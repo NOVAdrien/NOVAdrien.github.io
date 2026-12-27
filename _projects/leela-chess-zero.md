@@ -4,6 +4,7 @@ title: "Explaining Leela Chess Zero"
 description: What neural chess engines look at, and where heatmaps fall short.
 importance: 2
 category: research
+stack: [PyTorch, MCTS, Explainable AI]
 github: https://github.com/NOVAdrien/lczerolens
 ---
 

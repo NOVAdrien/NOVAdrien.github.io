@@ -1,0 +1,126 @@
+---
+layout: default
+---
+{% assign home = site.data.home %}
+{% assign socials = site.data.socials %}
+
+<section class="nw-hero" id="about">
+  <svg class="nw-sky" viewBox="0 0 1280 640" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+    <g>
+      {% assign stars = '60 90,210 40,420 70,610 30,690 190,730 420,905 60,1080 30,1230 120,1250 330,1190 520,650 560,30 420,340 600,20 240' | split: ',' %}
+      {% for star in stars %}
+        {% assign xy = star | split: ' ' %}
+        <circle cx="{{ xy[0] }}" cy="{{ xy[1] }}" r="1.2"></circle>
+      {% endfor %}
+    </g>
+    <path class="nw-meteor" d="M640 40L570 -4"></path>
+  </svg>
+  <div class="nw-intro">
+    <h1>
+      {{ site.first_name }}
+      {{ site.last_name }}
+    </h1>
+    <div class="nw-lead">{{ content }}</div>
+    {% if home.availability %}
+      <div class="nw-status"><span class="nw-dot"></span>{{ home.availability | markdownify }}</div>
+    {% endif %}
+    <div class="nw-actions">
+      <a class="nw-btn nw-primary" href="{{ socials.cv_pdf | relative_url }}"
+        ><i class="fa-solid fa-download" aria-hidden="true"></i>Download my CV</a
+      >
+      <a class="nw-btn" href="mailto:{{ socials.email }}">Get in touch</a>
+      <a class="nw-btn nw-icon" href="https://www.linkedin.com/in/{{ socials.linkedin_username }}" aria-label="LinkedIn"
+        ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i
+      ></a>
+      <a class="nw-btn nw-icon" href="https://github.com/{{ socials.github_username }}" aria-label="GitHub"
+        ><i class="fa-brands fa-github" aria-hidden="true"></i
+      ></a>
+    </div>
+    {% if home.location %}
+      <p class="nw-place"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{{ home.location }}</p>
+    {% endif %}
+  </div>
+  <div class="nw-photo">
+    <img
+      src="{{ page.image | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
+      alt="{{ site.first_name }} {{ site.last_name }}"
+      width="760"
+      height="760"
+    >
+    <svg class="nw-frame" viewBox="0 0 320 320" aria-hidden="true">
+      <path d="M3 40V3H40M280 3H317V40M317 280V317H280M40 317H3V280"></path>
+    </svg>
+  </div>
+</section>
+
+<section class="nw-section" id="experience">
+  <h2>Experience</h2>
+  <ol class="nw-timeline">
+    {% for job in home.experience %}
+      <li
+        {% if job.current %}
+          class="current"
+        {% endif %}
+      >
+        <div class="nw-row">
+          <h3>{{ job.role }}</h3>
+          <span class="nw-dates">{{ job.dates }}</span>
+        </div>
+        <p class="nw-where">{{ job.place }}</p>
+        <p>{{ job.text }}</p>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="nw-section" id="projects">
+  <h2>Projects</h2>
+  <div class="nw-grid">
+    {% assign categories = 'research,engineering' | split: ',' %}
+    {% for category in categories %}
+      {% assign sorted_projects = site.projects | where: 'category', category | sort: 'importance' %}
+      {% for project in sorted_projects %}
+        {% include projects.liquid %}
+      {% endfor %}
+    {% endfor %}
+  </div>
+  <p class="nw-more"><a href="{{ '/projects/' | relative_url }}">All projects and more code</a></p>
+</section>
+
+<section class="nw-section" id="education">
+  <h2>Education</h2>
+  <div class="nw-grid nw-two">
+    {% for item in home.education %}
+      <div class="nw-card">
+        <h3>{{ item.school }}</h3>
+        <p class="nw-strong">{{ item.degree }}</p>
+        <p class="nw-where">{{ item.dates }}</p>
+        <p>{{ item.text }}</p>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="nw-section" id="skills">
+  <h2>Skills</h2>
+  <div class="nw-grid nw-four">
+    {% for group in home.skills %}
+      <div class="nw-skill">
+        <h3>{{ group.name }}</h3>
+        <ul class="nw-tags">
+          {% for item in group.items %}
+            <li>{{ item }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="nw-section nw-contact" id="contact">
+  <div>
+    <h2>Let’s talk</h2>
+    <a href="mailto:{{ socials.email }}">{{ socials.email }}</a>
+  </div>
+  <p>{{ home.hobbies }}</p>
+</section>

@@ -4,6 +4,7 @@ title: "Parallel meet-in-the-middle search"
 description: Hybrid MPI/OpenMP search, 129× faster on 50 nodes.
 importance: 1
 category: engineering
+stack: [C, MPI, OpenMP]
 github: https://github.com/NOVAdrien/HPC-Project
 ---
 

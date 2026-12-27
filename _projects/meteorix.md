@@ -4,6 +4,7 @@ title: "METEORIX: onboard meteor detection"
 description: Benchmarking real-time object detectors for a nanosatellite.
 importance: 1
 category: research
+stack: [YOLO, DETR, Edge AI]
 ---
 
 _Polytech Sorbonne / LIP6, October 2025 to present_
