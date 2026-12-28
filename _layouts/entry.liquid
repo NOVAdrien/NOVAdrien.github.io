@@ -60,17 +60,33 @@ layout: default
 
   {% if page.collection == 'projects' %}
     {% assign sorted_projects = site.projects | sort: 'importance' %}
-    {% assign next = sorted_projects | first %}
+    {% assign previous = null %}
+    {% assign next = null %}
     {% for project in sorted_projects %}
-      {% if project.importance > page.importance %}
+      {% if project.importance < page.importance %}
+        {% assign previous = project %}
+      {% elsif project.importance > page.importance %}
         {% assign next = project %}
         {% break %}
       {% endif %}
     {% endfor %}
-    <a class="nw-card nw-next" href="{{ next.url | relative_url }}">
-      <span>Next project</span>
-      <strong>{{ next.title }}</strong>
-      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-    </a>
+    <nav class="nw-pager" aria-label="Other projects">
+      {% if previous %}
+        <a class="nw-card nw-previous" href="{{ previous.url | relative_url }}">
+          <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+          <span
+            >Previous project<strong>{{ previous.title }}</strong></span
+          >
+        </a>
+      {% endif %}
+      {% if next %}
+        <a class="nw-card nw-next" href="{{ next.url | relative_url }}">
+          <span
+            >Next project<strong>{{ next.title }}</strong></span
+          >
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      {% endif %}
+    </nav>
   {% endif %}
 </div>

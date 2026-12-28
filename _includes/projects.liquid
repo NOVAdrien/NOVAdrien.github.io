@@ -2,7 +2,7 @@
   {% if project.img %}
     <img
       class="nw-thumb{% if project.img_fit == 'contain' %} nw-contain{% endif %}"
-      src="{{ project.img | relative_url }}"
+      src="{{ project.card_img | default: project.img | relative_url }}"
       {% if project.img_position %}
         style="object-position: {{ project.img_position }}"
       {% endif %}

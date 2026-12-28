@@ -29,7 +29,7 @@ layout: default
     {% endif %}
     <div class="nw-actions">
       <a class="nw-btn nw-primary" href="{{ socials.cv_pdf | relative_url }}" target="_blank" rel="noopener"
-        ><i class="fa-solid fa-download" aria-hidden="true"></i>Download my CV</a
+        ><i class="fa-solid fa-file-lines" aria-hidden="true"></i>View my CV</a
       >
       <a class="nw-btn" href="mailto:{{ socials.email }}">Get in touch</a>
       <a class="nw-btn nw-icon" href="https://www.linkedin.com/in/{{ socials.linkedin_username }}" aria-label="LinkedIn"
@@ -94,6 +94,9 @@ layout: default
           </div>
           <p class="nw-where">{{ job.place }}</p>
           <p>{{ job.text }}</p>
+          {% if job.output %}
+            <p class="nw-output">{{ job.output }}</p>
+          {% endif %}
         </li>
       {% endfor %}
     </ol>
@@ -115,7 +118,7 @@ layout: default
 
 <section class="nw-section" id="education">
   <h2>Education</h2>
-  <div class="nw-grid nw-two">
+  <div class="nw-grid nw-schools">
     {% for item in home.education %}
       <div class="nw-card">
         <h3>{{ item.school }}</h3>
@@ -124,6 +127,9 @@ layout: default
           <p class="nw-strong">{{ item.note }}</p>
         {% endif %}
         <p class="nw-where">{{ item.dates }}</p>
+        {% if item.place %}
+          <p>{{ item.place }}</p>
+        {% endif %}
         {% for group in item.courses %}
           <h4>{{ group.name }}</h4>
           <ul class="nw-tags">
@@ -139,15 +145,25 @@ layout: default
 
 <section class="nw-section" id="skills">
   <h2>Skills</h2>
-  <div class="nw-grid nw-four">
+  <div class="nw-grid nw-two">
     {% for group in home.skills %}
-      <div class="nw-skill">
+      <div class="nw-card nw-skill">
         <h3>{{ group.name }}</h3>
-        <ul class="nw-tags">
-          {% for item in group.items %}
-            <li>{{ item }}</li>
+        <ul class="nw-logos">
+          {% for logo in group.logos %}
+            <li>
+              <span><img src="{{ logo[1] | prepend: '/assets/img/skills/' | relative_url }}" alt="" width="34" height="34" loading="lazy"></span>
+              {{ logo[0] }}
+            </li>
           {% endfor %}
         </ul>
+        {% if group.items %}
+          <ul class="nw-tags">
+            {% for item in group.items %}
+              <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        {% endif %}
       </div>
     {% endfor %}
   </div>

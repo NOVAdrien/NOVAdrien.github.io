@@ -11,7 +11,7 @@ facts:
   - [When, "April to May 2025"]
   - [Where, "Polytech Sorbonne"]
   - [Course, "Computer architecture"]
-  - [Team, "2 students"]
+  - [Team, "Kareem Abi Kaedbey and me"]
 links:
   - ["Code on GitHub", https://github.com/NOVAdrien/Transformations-d-images-en-assembleur]
 ---

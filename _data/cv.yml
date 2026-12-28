@@ -28,19 +28,9 @@ cv:
         studyType: Engineering Degree
         start_date: "2024"
         highlights:
-          - Expected 2028. Master's-level engineering program, after an integrated preparatory cycle (2022–2024).
+          - Expected 2028. Master's-level engineering program (MAIN), after the integrated preparatory program PeiP (2022–2024).
           - "Coursework: High-Performance Computing, Machine Learning, Operating Systems & Assembly."
     Experience:
-      - company: METEORIX, Polytech Sorbonne / LIP6
-        position: Embedded AI & Edge System Benchmarking
-        location: Paris, France
-        start_date: 2025-10
-        summary: Research project for nanosatellite onboard processing, Oct. 2025 – Present
-        highlights:
-          - Designed and executed performance benchmarking pipelines for real-time object detection models for onboard use under strict bandwidth and compute constraints.
-          - Evaluated latency, throughput, and accuracy trade-offs across YOLO26n, DETR-ResNet-50, and RF-DETR Small.
-          - Built automated evaluation tooling, confidence/IoU threshold sensitivity sweeps, and out-of-distribution error analysis on 1,382 validation images.
-          - Co-authoring a paper on lightweight embedded vision for autonomous satellite triage.
       - company: BPCE Infogérance & Technologies
         position: Full Stack Engineer Intern
         location: Paris, France
@@ -73,13 +63,13 @@ cv:
         position: Research Intern – Data Mining & Spatial Analysis
         location: Paris, France
         start_date: 2023-05
-        end_date: 2023-12
-        summary: May – Dec. 2023
+        end_date: 2023-06
+        summary: May – June 2023
         highlights:
           - Processed multi-city US climate datasets in R; built automated spatial visualizations and trend analysis tools for environmental data mining.
     Volunteer:
       - company: OMER Human-Powered Submarine Team, ETS Montréal
-        position: Data Engineer (Volunteer)
+        position: Data & Telemetry Lead (Volunteer)
         location: Montréal, QC
         start_date: 2026-09
         summary: Sep. 2026 – Present
@@ -100,16 +90,28 @@ cv:
           - A. Panguel
         publisher: METEORIX manuscript, in preparation (co-author)
     Projects:
-      - name: Cardiac MRI Segmentation & Disease Classification
-        start_date: 2026-10
-        summary: ETS Montréal, Oct. 2026 – Present
+      - name: "METEORIX: Embedded AI & Edge System Benchmarking"
+        start_date: 2025-10
+        summary: Polytech Sorbonne / LIP6, Oct. 2025 – Present
         highlights:
-          - Developing a semi-supervised U-Net on ACDC cine MRI with 204 labeled and 1,004 unlabeled slices, and adapting it to classify scans into five diagnostic groups.
+          - Research project for nanosatellite onboard processing, continued from a fourth-year industrial project at Polytech Sorbonne.
+          - Designed and executed performance benchmarking pipelines for real-time object detection models for onboard use under strict bandwidth and compute constraints.
+          - Evaluated latency, throughput, and accuracy trade-offs across YOLO26n, DETR-ResNet-50, and RF-DETR Small.
+          - Built automated evaluation tooling, confidence/IoU threshold sensitivity sweeps, and out-of-distribution error analysis on 1,382 validation images.
+          - Co-authoring a paper on lightweight embedded vision for autonomous satellite triage.
+      - name: Cardiac MRI Segmentation & Disease Classification
+        url: https://github.com/Henri-04/cardiac-mri-segmentation-diagnosis
+        start_date: 2026-10
+        end_date: 2026-12
+        summary: ETS Montréal, Oct. – Dec. 2026
+        highlights:
+          - Co-developed a semi-supervised U-Net on ACDC cine MRI with 204 labeled and 1,004 unlabeled slices (validation Dice 0.907), and a classifier for five diagnostic groups (87.9% cross-validated accuracy).
       - name: Distributed Flight Delay Analytics & Predictive Modeling
         start_date: 2026-10
-        summary: ETS Montréal, Oct. 2026 – Present
+        end_date: 2026-12
+        summary: ETS Montréal, Oct. – Dec. 2026
         highlights:
-          - Engineered a leakage-aware pipeline over multi-gigabyte flight and weather data with PySpark, HDFS, and Spark SQL, with streaming risk scoring in Spark Structured Streaming and MLlib.
+          - Co-engineered a leakage-aware pipeline over multi-gigabyte flight and weather data with PySpark, HDFS, and Spark SQL, with streaming risk scoring in Spark Structured Streaming and MLlib.
       - name: Ames Housing Data Analysis & Price Modeling
         url: https://github.com/NOVAdrien/Projet-Analyse-de-donnees-AmesHousing
         start_date: 2026-03

@@ -11,7 +11,7 @@ facts:
   - [When, "March to April 2026"]
   - [Where, "Polytech Sorbonne"]
   - [Course, "Data analysis"]
-  - [Team, "2 students"]
+  - [Team, "Kareem Abi Kaedbey and me"]
 links:
   - ["Code and report on GitHub", https://github.com/NOVAdrien/Projet-Analyse-de-donnees-AmesHousing]
 ---

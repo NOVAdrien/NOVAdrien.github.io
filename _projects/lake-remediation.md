@@ -11,7 +11,8 @@ facts:
   - [When, "April to May 2025"]
   - [Where, "Polytech Sorbonne"]
   - [Course, "Scientific computing"]
-  - [Team, "4 students"]
+  - [Team, "Kareem Abi Kaedbey, Roger Daccache, Alexis Duch and me"]
+  - [Supervisor, "Myriam Comte"]
 links:
   - ["Code and report on GitHub", https://github.com/NOVAdrien/Modelisation-de-depollution-d-un-lac-avec-un-bioreacteur]
 ---

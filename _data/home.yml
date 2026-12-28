@@ -1,24 +1,26 @@
 # Short texts shown on the home page. The full CV is in cv.yml.
-subtitle: Engineering student focused on machine learning, deep learning and computer vision
-location: Montréal, Québec · Paris, France
+subtitle: Engineering student focused on data science, machine learning, deep learning and computer vision
+location: Montréal, QC, Canada · Paris, France
 availability: "Looking for a **6 to 8 month research project or internship** from **May 2027**" # leave empty to hide the badge
 hobbies: Away from the keyboard, I practise karate (3rd Dan) and Krav Maga, play jazz piano, and play chess.
 
 about:
   - title: My profile
     text: >-
-      I’m an engineering student in applied mathematics and computer science at **Polytech Sorbonne** in Paris.
-      Since September 2026 I’ve been in Montréal for a double degree with a master’s in information technology engineering at **ÉTS**.
+      I’m an engineering student at **Polytech Sorbonne** in Paris, in the Applied Mathematics and Computer Science programme (MAIN).
+      Since September 2026 I’ve been in Montréal for a double degree with a master’s in Information Technology Engineering at **ÉTS**
+      (_maîtrise en génie des technologies de l’information_).
       Most of my projects are about deep learning under a real constraint: little compute, little labelled data, or a decision that someone has to understand.
+  - title: What I’m doing
+    text: >-
+      I’m working on **METEORIX**, where I benchmark real-time object detectors for a nanosatellite and co-author a paper.
+      I’m also the data and telemetry lead of **OMER**, the ÉTS club that designs and builds a human-powered submarine.
   - title: What I’ve done
     text: >-
       At **LIP6**, I studied how neural chess engines make their decisions, and published a report on HAL.
       At **BPCE**, I built and deployed Python microservices.
-      Before that, two research internships at Sorbonne Université took me through numerical modelling and climate data.
-  - title: What I’m doing
-    text: >-
-      I’m benchmarking real-time object detectors for **METEORIX**, a nanosatellite project, and co-authoring a paper on it.
-      At ÉTS, I’m working on semi-supervised segmentation of cardiac MRI, and I lead data engineering for **OMER**, the human-powered submarine team.
+      At ÉTS, my team segmented **cardiac MRI** with few labelled images.
+      Earlier, two research internships at Sorbonne Université took me through numerical modelling and rainfall data.
   - title: What I’m looking for
     text: >-
       To complete my double degree, I’m looking for a 6 to 8 month application project from **May 2027**.
@@ -28,31 +30,26 @@ about:
 experience:
   - name: Research
     jobs:
-      - role: Embedded AI benchmarking
-        place: METEORIX, Polytech Sorbonne / LIP6
-        dates: Oct. 2025 to present
-        text: Benchmarking pipelines for real-time object detectors that must run on board a nanosatellite. Co-authoring a paper on the work.
-        page: /projects/meteorix/
-        current: true
       - role: Research engineering intern
-        place: LIP6, Sorbonne Université
+        place: LIP6, Sorbonne Université, Paris
         dates: Aug. 2025 to Mar. 2026
-        text: Explainability of neural chess engines (Lc0, Maia), an MCTS variant, and a report published on HAL.
-        page: /projects/leela-chess-zero/
+        text: Explainability of neural chess engines (Lc0, Maia) and an MCTS variant, with Yoann Poupart.
+        output: Report published on HAL.
+        page: /experience/lip6/
       - role: Research intern, numerical modelling
-        place: LJLL, Sorbonne Université
+        place: LJLL, Sorbonne Université, Paris
         dates: May to June 2025
-        text: Multi-link Lagrangian mechanical models simulated in Python, with Fourier frequency sweeps.
+        text: Mechanical model of a bronchial cilium, simulated in Python, with Fabien Vergnet.
         page: /experience/ljll/
       - role: Research intern, data mining
-        place: METIS, Sorbonne Université
-        dates: May to Dec. 2023
-        text: Multi-city US climate datasets in R, with automated spatial visualisations.
+        place: METIS, Sorbonne Université, Paris
+        dates: May to June 2023
+        text: Effect of cities on rainfall, studied in R on six US cities, with Morgane Lalonde-Le Pajolec.
         page: /experience/metis/
   - name: Industry
     jobs:
       - role: Full stack engineer intern
-        place: BPCE Infogérance & Technologies
+        place: BPCE Infogérance & Technologies, Paris
         dates: May to Aug. 2026
         text: Python microservices with FastAPI, deployed with Docker on OpenShift, and Jenkins CI/CD pipelines.
         page: /experience/bpce/
@@ -61,45 +58,66 @@ education:
   - school: ÉTS Montréal
     degree: Master’s in Information Technology Engineering
     note: Double degree with Polytech Sorbonne
+    place: Montréal, QC, Canada
     dates: 2026 to 2028
     courses:
       - name: Courses
         items: [Deep learning for computer vision, Big data analytics, Software quality assurance, Project management]
   - school: Polytech Sorbonne
-    degree: Engineering degree in Applied Mathematics and Computer Science
+    degree: Engineering degree in Applied Mathematics and Computer Science (MAIN)
+    place: Paris, France
     dates: 2024 to 2028
     courses:
-      - name: Data and statistics
-        items: [Data analysis, Inferential statistics, Probability, Stochastic processes]
-      - name: Applied mathematics
+      - name: Selected courses
         items:
           [
+            Machine learning,
+            Data analysis,
+            Inferential statistics,
             Continuous optimisation,
-            Nonlinear systems and numerical optimisation,
-            Numerical linear algebra,
-            Numerical analysis of PDEs,
-            Fourier analysis and convolution,
-          ]
-      - name: Computer science
-        items:
-          [
             High-performance computing,
             Advanced and distributed algorithms,
-            Object-oriented C++ and UML,
-            Computer architecture,
-            Systems programming,
-            Databases,
+            Object-oriented C++,
           ]
+  - school: Polytech Sorbonne, PeiP
+    degree: Integrated preparatory programme
+    note: The two years of undergraduate study that lead to the engineering degree
+    place: Paris, France
+    dates: 2022 to 2024
 
 cv:
   text: My full CV has more detail on my internships, projects and courses. You can read it on this site or open the PDF.
 
+# "logos" are shown as tiles (images in assets/img/skills), "items" as plain tags below them.
 skills:
-  - name: Languages
-    items: [Python, C, C++, R, SQL, RISC-V assembly]
-  - name: Deep learning and vision
-    items: [PyTorch, TensorFlow, YOLO, DETR, U-Net, Explainable AI]
+  - name: Programming languages
+    logos:
+      - [Python, python.svg]
+      - [C, c.svg]
+      - [C++, cplusplus.svg]
+      - [R, r.svg]
+      - [SQL, sql.svg]
+      - [RISC-V, riscv.svg]
+  - name: Machine learning and vision
+    logos:
+      - [PyTorch, pytorch.svg]
+      - [TensorFlow, tensorflow.svg]
+      - [scikit-learn, scikitlearn.svg]
+    items: [YOLO, DETR, U-Net, Explainable AI, Semi-supervised learning]
   - name: Data and scientific computing
-    items: [PySpark, Spark SQL, HDFS, Scikit-Learn, SciPy, Pandas]
-  - name: HPC and DevOps
-    items: [MPI, OpenMP, Linux, Docker, OpenShift, FastAPI, Jenkins]
+    logos:
+      - [Spark, apachespark.svg]
+      - [Hadoop, hadoop.svg]
+      - [pandas, pandas.svg]
+      - [NumPy, numpy.svg]
+      - [SciPy, scipy.svg]
+    items: [PySpark, Spark SQL, HDFS, Statistical modelling]
+  - name: Systems and DevOps
+    logos:
+      - [Linux, linux.png]
+      - [Docker, docker.svg]
+      - [OpenShift, openshift.svg]
+      - [FastAPI, fastapi.svg]
+      - [Jenkins, jenkins.svg]
+      - [Git, git.svg]
+    items: [High-performance computing, MPI, OpenMP]
