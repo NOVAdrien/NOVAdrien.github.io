@@ -4,8 +4,9 @@ title: "Explaining Leela Chess Zero"
 description: What neural chess engines look at, and where heatmaps fall short.
 importance: 2
 category: research
-img: assets/img/projects/leela-chess-zero.jpg
-caption: "From my report, on a mate-in-one puzzle: the search moves pieces away from the blue squares and towards the red ones. Leela Chess Zero highlights the winning move, rook d1 to d3."
+img: assets/img/projects/leela-heatmaps.png
+card_img: assets/img/projects/leela-heatmaps-card.png
+caption: "Two heatmaps of the same chess position. The colour of a square shows the weight it receives."
 stack: [PyTorch, MCTS, Explainable AI]
 facts:
   - [Origin, "Third-year project at Polytech Sorbonne, continued as an internship"]
