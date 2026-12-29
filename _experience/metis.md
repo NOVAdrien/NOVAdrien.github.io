@@ -6,9 +6,9 @@ img: assets/img/experience/metis.png
 caption: "From my report: direction and speed of the wind at a rain gauge in Chicago."
 stack: [R, Data mining, Spatial analysis]
 facts:
-  - [When, "May to June 2023"]
+  - [When, "May to December 2023"]
   - [Where, "METIS (UMR 7619), Sorbonne Université, Paris"]
-  - [Type, "Four-week research internship"]
+  - [Type, "Research internship (May to June), then a continued collaboration"]
   - [Supervisor, "Morgane Lalonde-Le Pajolec, PhD student"]
 ---
 
@@ -19,5 +19,7 @@ facts:
 - Learned R, then adapted and wrote scripts that process the rainfall, wind and land-use data.
 - Mapped the land use around the gauges and drew wind roses.
 - Plotted rainfall against the share of urban land around the gauge, for each wind direction, in more than a hundred graphs.
+
+After the internship, I kept working with Morgane until December.
 
 **Result.** The trends are almost flat, so this method showed no effect of cities on rainfall. Studies based on radar and satellite data do report one. The method remains light in storage and computation.

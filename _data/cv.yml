@@ -63,8 +63,8 @@ cv:
         position: Research Intern – Data Mining & Spatial Analysis
         location: Paris, France
         start_date: 2023-05
-        end_date: 2023-06
-        summary: May – June 2023
+        end_date: 2023-12
+        summary: May – Dec. 2023
         highlights:
           - Processed multi-city US climate datasets in R; built automated spatial visualizations and trend analysis tools for environmental data mining.
     Volunteer:
@@ -85,20 +85,19 @@ cv:
         publisher: HAL Repository, hal-05321380
         releaseDate: "2025"
         url: https://hal.science/hal-05321380
-      - title: "Onboard Meteor Detection Using Embedded Vision and Deep Learning: A Comparative Study of YOLO26, DETR-ResNet-50, and RF-DETR"
+      - title: Paper on onboard meteor detection (METEORIX)
         authors:
           - A. Panguel
-        publisher: METEORIX manuscript, in preparation (co-author)
+        publisher: In preparation (co-author)
     Projects:
       - name: "METEORIX: Embedded AI & Edge System Benchmarking"
         start_date: 2025-10
-        summary: Polytech Sorbonne / LIP6, Oct. 2025 – Present
+        end_date: "2026"
+        summary: Polytech Sorbonne / LIP6, from Oct. 2025
         highlights:
           - Research project for nanosatellite onboard processing, continued from a fourth-year industrial project at Polytech Sorbonne.
-          - Designed and executed performance benchmarking pipelines for real-time object detection models for onboard use under strict bandwidth and compute constraints.
-          - Evaluated latency, throughput, and accuracy trade-offs across YOLO26n, DETR-ResNet-50, and RF-DETR Small.
-          - Built automated evaluation tooling, confidence/IoU threshold sensitivity sweeps, and out-of-distribution error analysis on 1,382 validation images.
-          - Co-authoring a paper on lightweight embedded vision for autonomous satellite triage.
+          - Benchmarked real-time object detection models for onboard use under strict bandwidth and compute constraints.
+          - Project finished; co-authoring a paper, in preparation.
       - name: Cardiac MRI Segmentation & Disease Classification
         url: https://github.com/Henri-04/cardiac-mri-segmentation-diagnosis
         start_date: 2026-10

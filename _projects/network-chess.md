@@ -11,7 +11,7 @@ facts:
   - [When, "December 2024 to January 2025"]
   - [Where, "Polytech Sorbonne"]
   - [Course, "Computer science project"]
-  - [Team, "2 students"]
+  - [Team, "Mohamed Saad El Abbadi and me"]
 links:
   - ["Code on GitHub", https://github.com/NOVAdrien/ChessGame]
 ---

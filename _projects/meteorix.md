@@ -1,32 +1,26 @@
 ---
 layout: entry
 title: "METEORIX: onboard meteor detection"
-description: Benchmarking real-time object detectors for a nanosatellite.
+description: Comparing real-time object detectors for a nanosatellite.
 importance: 1
 category: research
-img: assets/img/projects/meteorix.jpg
-caption: "The steps of the project, from the dataset to the comparison of the detectors."
-stack: [YOLO, DETR, Edge AI]
+img: assets/img/projects/meteorix.svg
+caption: "Illustration: a detector frames a meteor seen from orbit."
+stack: [Computer vision, Object detection, Edge AI]
 facts:
-  - [When, "October 2025 to present"]
+  - [When, "From October 2025"]
   - [Where, "Polytech Sorbonne / LIP6, Paris"]
   - [Origin, "Fourth-year industrial project at Polytech Sorbonne"]
   - [Role, "Benchmarking, co-author of the paper"]
-  - [Status, "In progress"]
+  - [Team, "Han Chen, Victor Soupramanien and me"]
+  - [Supervisors, "Giulia Perciballi and Adrien Cassagne"]
+  - [Status, "Project finished, paper in preparation"]
 ---
 
 **Problem.** A nanosatellite can't send every image it takes back to Earth, so it has to decide on board which ones contain a meteor. That means running a detector with very little compute and bandwidth.
 
-It began as my fourth-year industrial project at Polytech Sorbonne, and I have continued it since.
+**Goal.** Compare real-time object detectors, to find out which ones suit these constraints.
 
-**What the project covers**
+**My role.** I worked on the benchmarking of the detectors, and I am a co-author of the paper. The project began as my fourth-year industrial project at Polytech Sorbonne, and we continued it afterwards.
 
-- Selecting, cleaning and annotating a dataset of meteor images.
-- Fine-tuning three detectors: YOLO26n, DETR-ResNet-50 and RF-DETR Small.
-- Benchmarking pipelines that measure latency, throughput and accuracy.
-- An automated evaluation on 1,382 validation images, with confidence and IoU threshold sweeps and an analysis of errors on out-of-distribution images.
-- Tests on annotated video sequences.
-
-**Next.** Running on an embedded device is a mid- to long-term goal.
-
-**Paper in preparation (co-author).** _Onboard Meteor Detection Using Embedded Vision and Deep Learning: A Comparative Study of YOLO26, DETR-ResNet-50, and RF-DETR._
+**What comes next.** We are preparing a paper. The methods and results will be added here once it is published.

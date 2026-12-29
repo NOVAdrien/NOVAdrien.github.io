@@ -8,12 +8,11 @@ about:
   - title: My profile
     text: >-
       I’m an engineering student at **Polytech Sorbonne** in Paris, in the Applied Mathematics and Computer Science programme (MAIN).
-      Since September 2026 I’ve been in Montréal for a double degree with a master’s in Information Technology Engineering at **ÉTS**
-      (_maîtrise en génie des technologies de l’information_).
+      Since September 2026 I’ve been in Montréal for a double degree with a master’s in Information Technology Engineering at **ÉTS**.
       Most of my projects are about deep learning under a real constraint: little compute, little labelled data, or a decision that someone has to understand.
   - title: What I’m doing
     text: >-
-      I’m working on **METEORIX**, where I benchmark real-time object detectors for a nanosatellite and co-author a paper.
+      I’m co-authoring a paper on **METEORIX**, a project that compares real-time object detectors for a nanosatellite.
       I’m also the data and telemetry lead of **OMER**, the ÉTS club that designs and builds a human-powered submarine.
   - title: What I’ve done
     text: >-
@@ -43,7 +42,7 @@ experience:
         page: /experience/ljll/
       - role: Research intern, data mining
         place: METIS, Sorbonne Université, Paris
-        dates: May to June 2023
+        dates: May to Dec. 2023
         text: Effect of cities on rainfall, studied in R on six US cities, with Morgane Lalonde-Le Pajolec.
         page: /experience/metis/
   - name: Industry
